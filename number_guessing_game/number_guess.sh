@@ -44,3 +44,4 @@ echo "The element with atomic number $ATOMIC_NUMBER is $NAME ($SYMBOL). It's a $
 # test: this script correctly handles atomic number and symbol inputs# User login logic added
 # Guessing loop logic added
 # Input validation improvements
+# User stats update logic
