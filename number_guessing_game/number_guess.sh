@@ -43,3 +43,4 @@ echo "The element with atomic number $ATOMIC_NUMBER is $NAME ($SYMBOL). It's a $
 # chore: remove invalid element with atomic_number 1000 (handled in DB)
 # test: this script correctly handles atomic number and symbol inputs# User login logic added
 # Guessing loop logic added
+# Input validation improvements
